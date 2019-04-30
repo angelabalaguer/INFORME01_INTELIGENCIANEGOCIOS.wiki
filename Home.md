@@ -1,0 +1,1 @@
+Welcome to the INFORME01_INTELIGENCIANEGOCIOS wiki!
